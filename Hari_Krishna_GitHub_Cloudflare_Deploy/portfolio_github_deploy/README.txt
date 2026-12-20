@@ -19,3 +19,4 @@ Cloudflare Workers Builds settings:
 - Deploy command: npx wrangler deploy
 - Preview command: keep default unless Cloudflare recommends otherwise
 Deployment test - December 2026
+Testing GitHub automatic deployment.
