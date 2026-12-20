@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b18">
+  <meta name="description" content="The personal portfolio of Hari Krishna — a computer science student, aspiring developer, and creative editor.">
+  <title>Hari Krishna | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <div class="background-glow glow-one" aria-hidden="true"></div>
+  <div class="background-glow glow-two" aria-hidden="true"></div>
+
+  <header class="header">
+    <a class="logo" href="#home" aria-label="Hari Krishna home">Hari<span>Krishna.</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open navigation menu" aria-controls="navigation" aria-expanded="false">☰</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="hello">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>Hari Krishna</span></h1>
+        <h2>Aspiring Developer <b>|</b> Creative Editor</h2>
+        <p class="intro">I enjoy building clean, user-friendly digital experiences and bringing creative ideas to life through code and editing.</p>
+        <div class="hero-buttons">
+          <a class="btn primary" href="#projects">Explore My Work <span aria-hidden="true">↗</span></a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+        <div class="quick-skills" aria-label="Featured skills"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Java</span><span>Video Editing</span></div>
+      </div>
+      <div class="profile-area">
+        <div class="profile-ring"><div class="profile-placeholder"><img src="assets/profile.webp" alt="Portrait of Hari Krishna" /></div></div>
+        <div class="floating-tag tag-top">CODING ✦</div>
+        <div class="floating-tag tag-bottom">CREATIVITY ✦</div>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading"><p>GET TO KNOW ME</p><h2>About <span>Me</span></h2></div>
+      <div class="about-card">
+        <p>I'm Hari Krishna, a Computer Science student specialising in Artificial Intelligence and Machine Learning. I'm passionate about technology, creativity, and learning new skills.</p>
+        <p>My interests include web development, programming, video editing, photography, and videography. I like experimenting with ideas, learning by doing, and continuously improving my work.</p>
+      </div>
+      <div class="interest-grid">
+        <article class="interest-card"><div class="interest-icon" aria-hidden="true">⌨</div><h3>Coding</h3><p>Turning ideas into functional websites and applications.</p></article>
+        <article class="interest-card"><div class="interest-icon" aria-hidden="true">✂</div><h3>Editing</h3><p>Creating engaging videos with rhythm, detail, and story.</p></article>
+        <article class="interest-card"><div class="interest-icon" aria-hidden="true">◎</div><h3>Photography</h3><p>Finding interesting moments, frames, and perspectives.</p></article>
+        <article class="interest-card"><div class="interest-icon" aria-hidden="true">▶</div><h3>Videography</h3><p>Capturing visuals and shaping them into a story.</p></article>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading"><p>THINGS I'VE BEEN WORKING ON</p><h2>My <span>Projects</span></h2></div>
+      <div class="project-track">
+        <article class="project-card"><div class="project-art art-one"><span>01</span><strong>HK<span>.</span></strong></div><div class="project-body"><p class="project-type">PERSONAL WEBSITE</p><h3>Personal Portfolio</h3><p>A website to showcase my skills, interests, projects, and creative journey.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div></article>
+        <article class="project-card"><div class="project-art art-two"><span>02</span><strong>PRABHAS<br><i>STREAMER</i></strong></div><div class="project-body"><p class="project-type">FAN WEBSITE CONCEPT</p><h3>Prabhas Streamer</h3><p>A cinematic fan website concept dedicated to Prabhas and his movies.</p><div class="tags"><span>Frontend</span><span>UI Design</span></div></div></article>
+        <article class="project-card"><div class="project-art art-three"><span>03</span><strong>BEYOND<br>CLASSROOM</strong></div><div class="project-body"><p class="project-type">LEARNING INITIATIVE</p><h3>Beyond Classroom</h3><p>A practical learning programme concept focused on real-world skills beyond textbooks.</p><div class="tags"><span>Education</span><span>Community</span></div></div></article>
+      </div>
+      <p class="scroll-note">MORE PROJECTS COMING SOON <span>✦</span></p>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading"><p>MY CURRENT TOOLKIT</p><h2>Skills & <span>Technologies</span></h2></div>
+      <div class="skill-cloud"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Java</span><span>Python</span><span>DBMS</span><span>SQL</span><span>Video Editing</span><span>Photoshop</span><span>Photography</span></div>
+      <p class="skills-note">Always learning. Always improving.</p>
+    </section>
+
+    <section class="contact" id="contact">
+      <p class="section-label">HAVE SOMETHING IN MIND?</p>
+      <h2>Let's create something<br><span>awesome together.</span></h2>
+      <p>I'm open to learning, collaboration, and creative opportunities.</p>
+      <a class="btn primary" href="mailto:illaharikrishna07@gmail.com">Get In Touch ↗</a>
+    </section>
+  </main>
+
+  <footer><a class="logo" href="#home">Hari<span>Krishna.</span></a><p>Designed & built by Hari Krishna <span class="footer-dot">✦</span></p><a href="#home" class="top-link">Back to top ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
