@@ -18,3 +18,4 @@ Cloudflare Workers Builds settings:
 - Build command: leave blank
 - Deploy command: npx wrangler deploy
 - Preview command: keep default unless Cloudflare recommends otherwise
+Deployment test - December 2026
